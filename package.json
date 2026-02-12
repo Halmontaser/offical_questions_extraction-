@@ -1,0 +1,27 @@
+{
+    "name": "ts-extraction",
+    "version": "1.0.0",
+    "description": "Two-step exam extraction in TypeScript",
+    "main": "index.js",
+    "scripts": {
+        "start": "ts-node src/index.ts",
+        "step1": "ts-node src/extract_structure.ts",
+        "step2": "ts-node src/extract_content.ts",
+        "coordinate": "npx ts-node src/extract_no_models.ts"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@google/generative-ai": "^0.24.1",
+        "dotenv": "^16.3.1",
+        "pdf-lib": "^1.17.1",
+        "sqlite3": "^5.1.7"
+    },
+    "devDependencies": {
+        "@types/node": "^20.10.0",
+        "@types/sqlite3": "^3.1.11",
+        "ts-node": "^10.9.1",
+        "typescript": "^5.3.2"
+    }
+}

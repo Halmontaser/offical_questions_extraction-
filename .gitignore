@@ -1,0 +1,24 @@
+
+# Dependencies
+node_modules
+dist
+
+# Environment variables
+.env
+
+# Backups and Data
+json_backup
+temp_chunks
+*.db
+*.sqlite
+pending.txt
+outputlogs*.txt
+check_data.ts
+check_stats.ts
+find_pending_no_models.ts
+test_model_ts.ts
+dump_*.py
+
+# OS
+.DS_Store
+Thumbs.db
